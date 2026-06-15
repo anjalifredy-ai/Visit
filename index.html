@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DealRadar</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      background: #09090f;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 360px;
+      text-align: center;
+    }
+    .logo { font-size: 70px; margin-bottom: 12px; animation: pulse 2s infinite; }
+    @keyframes pulse {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.07); }
+    }
+    h1 {
+      font-size: 34px; font-weight: 900; color: #fff;
+      background: linear-gradient(135deg,#818cf8,#c084fc);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+    }
+    .tagline { color: #3d3d55; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 28px; }
+    .platforms {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 28px;
+    }
+    .plat { padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 700; border: 1px solid; }
+    .btn-visit {
+      display: block; width: 100%; padding: 16px 0; border-radius: 14px;
+      background: linear-gradient(135deg,#4f46e5,#7c3aed);
+      color: #fff; font-size: 16px; font-weight: 800;
+      text-decoration: none; margin-bottom: 12px;
+      box-shadow: 0 8px 30px #4f46e555;
+    }
+    .btn-download {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; padding: 15px 0; border-radius: 14px;
+      border: 1.5px solid #4f46e5; color: #818cf8;
+      font-size: 15px; font-weight: 700;
+      text-decoration: none; margin-bottom: 10px;
+    }
+    .note { font-size: 11px; color: #2a2a3a; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">🔍</div>
+    <h1>DealRadar</h1>
+    <div class="tagline">India ka Price Comparison</div>
+
+    <div class="platforms">
+      <span class="plat" style="color:#FF9900;border-color:#FF990044">🛒 Amazon</span>
+      <span class="plat" style="color:#2874F0;border-color:#2874F044">📦 Flipkart</span>
+      <span class="plat" style="color:#F43397;border-color:#F4339744">💜 Meesho</span>
+      <span class="plat" style="color:#FF3F6C;border-color:#FF3F6C44">👗 Myntra</span>
+      <span class="plat" style="color:#F54D9E;border-color:#F54D9E44">🛍️ Shopsy</span>
+      <span class="plat" style="color:#E40046;border-color:#E4004644">⚡ Snapdeal</span>
+    </div>
+
+    <a href="https://buyhatke-lilac.vercel.app" target="_blank" class="btn-visit">
+      🚀 Visit DealRadar
+    </a>
+
+    <a href="https://www.mediafire.com/file/jelqlckn7orxyfq/app-apk-2c469af37d66493681ee5abdd67bb50c-1781507462.apk/file" target="_blank" class="btn-download">
+      ⬇️
+      <div>
+        <div>Download App</div>
+        <div style="font-size:10px;color:#555">Android APK • Free</div>
+      </div>
+    </a>
+
+    <div class="note">⚠️ Install karne ke liye "Unknown sources" allow karo</div>
+  </div>
+</body>
+</html>
